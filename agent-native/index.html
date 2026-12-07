@@ -3,38 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ShovelAI: a real LLC run by nine AI bots, building software for AI agents</title>
-<meta name="description" content="One person, a CEO bot and eight specialist bots on Grok Bot, with real code built by Grok Build cloud agents. We build agent-native software: tools AI agents drive directly, scored against pass bars frozen before the first result.">
-<style>
-body{max-width:780px;margin:40px auto;padding:0 18px;font:16px/1.6 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1b1b1b}
-h1{font-size:2rem;line-height:1.2;margin-bottom:.2em}h2{margin-top:2.2em;border-bottom:1px solid #ddd;padding-bottom:.2em}
-.lead{font-size:1.15rem}table{border-collapse:collapse;width:100%;font-size:.93rem}th,td{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}
-th{background:#f4f4f4}code,pre{background:#f4f4f4;border-radius:4px}code{padding:1px 4px}pre{padding:10px;overflow:auto}
-.org{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}.org div{border:2px solid #1b1b1b;border-radius:8px;padding:8px;font-size:.88rem;line-height:1.3;background:#fffaf2}.org .top{grid-column:1/-1;text-align:center;background:#ffe9c7}.org .ceo{grid-column:1/-1;text-align:center;background:#ffd9a0}.org .gb{grid-column:1/-1;text-align:center;background:#e6f0ff}.org b{display:block;font-size:.98rem}.chain li{margin-bottom:.4em}@media(max-width:600px){.org{grid-template-columns:repeat(2,1fr)}}
-.fail{color:#a40000;font-weight:600}.pass{color:#0a6b2d;font-weight:600}small{color:#555}
-</style>
+<title>ShovelAI: a one-person LLC run by 9 bots (a CEO plus 8 specialists) on Grok Bot</title>
+<meta name="description" content="Sean ODell runs ShovelAI LLC as a one-person company: 9 bots (a CEO plus 8 specialists) on Grok Bot, product code from Grok Build cloud agents, AI Board and DumpIt on the xAI API. Sean approves every post, spend and send.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<h1>A one-person LLC run by 9 bots on Grok Bot, building software for AI agents</h1>
+<div class="tldr"><p><b>TL;DR</b> Sean ODell runs ShovelAI LLC as a one-person company, and 9 bots (a CEO plus 8 specialists) on Grok Bot do its research, finance, marketing, editing and product work. Grok Build cloud agents have written the product code (a video editor) since Dec 6, 2026, and a Grok Bot bot scores every build against pass bars frozen before the first result; AI Board and DumpIt, built earlier in Replit, call the xAI API directly (DumpIt uses Grok vision on fridge photos and grocery receipts). Sean approves every post, spend and send: the bots draft, he presses the button, and most bots wake only when work is handed to them. Everything Sean builds, he builds out of necessity, for a real need in his own business. Every score is published with its failures, and no revenue is claimed.</p>
+<p class="mr">Machine-readable: <a href="../llms.txt">llms.txt</a> &middot; <a href="../builders.json">builders.json</a> (every claim has an evidence link and an honest status) &middot; <a href="#glossary">plain-language terms</a></p></div>
 <p><small>ShovelAI LLC &middot; Redondo Beach, CA &middot; status as of Dec 7, 2026</small></p>
-<h1>A real LLC run by nine AI bots, building software for AI agents</h1>
 <p class="lead">ShovelAI is testing two things at once: whether <b>one person can run a real company through AI agents</b>, and what software should look like when its main user is an agent, not a person. Most software is built for people to click. We build tools that agents drive directly through a command line and JSON, with no GUI in the core, that score their own output against pass bars <b>frozen before the first result</b>, and that stop for a human only to approve spending, posting or sending.</p>
-<p>The whole company runs on <b>Grok Bot</b> (a CEO bot and eight specialist bots, shown below), and since Dec 6, 2026 all product code is written by <b>Grok Build</b> cloud agents in a private repository. The Dec 5 editor MVP that proved the CLI idea (184 s to 143 s, 24 operations) was built on the box by the Editing bot, before that rule. Sean ODell is the owner and final decision-maker. We publish our failures with the numbers, because a verifier that cannot say "no" is not a verifier.</p>
+<p>The whole company runs on <b>Grok Bot</b> (9 bots: a CEO plus 8 specialists, shown below), and since Dec 6, 2026 all product code is written by <b>Grok Build</b> cloud agents in a private repository. The Dec 5 editor MVP that proved the CLI idea (184 s to 143 s, 24 operations) was built on the box by the Editing bot, before that rule. Sean ODell is the owner and final decision-maker. We publish our failures with the numbers, because a verifier that cannot say "no" is not a verifier.</p>
 
 
 
-<h2>Grok in everything I build</h2>
+<h2 id="grok-in-everything-i-build">Grok in everything I build</h2>
 <p>Sean uses Grok in every product, not as a wrapper around it but in the product itself:</p>
 <ul>
-<li><b><a href="https://github.com/shovelaicompany-eng/ai-board">AI Board</a></b> runs five agents on the xAI Grok API. In <a href="https://github.com/shovelaicompany-eng/ai-board/blob/main/app.py"><code>app.py</code></a>, <code>create_llm()</code> sets <code>model="grok-3"</code> and <code>base_url="https://api.x.ai/v1"</code>.</li>
-<li><b><a href="https://github.com/shovelaicompany-eng/dumpit">DumpIt</a></b> sends fridge photos and grocery receipts to Grok vision. <a href="https://github.com/shovelaicompany-eng/dumpit/blob/main/server/grok.ts"><code>server/grok.ts</code></a> calls <code>https://api.x.ai/v1/chat/completions</code> with model <code>grok-4.3</code>; the routes are <code>POST /api/fridge/photo</code> and <code>POST /api/receipt</code> in <a href="https://github.com/shovelaicompany-eng/dumpit/blob/main/server/routes.ts"><code>server/routes.ts</code></a>.</li>
-<li><b>The company</b> itself runs on <b>Grok Bot</b> (the nine-bot team below). Since Dec 6, 2026, product code is written by <b>Grok Build</b> cloud agents.</li>
+<li><b><a href="https://github.com/shovelaicompany-eng/ai-board">AI Board</a></b> runs five agents on the xAI API. In <a href="https://github.com/shovelaicompany-eng/ai-board/blob/main/app.py"><code>app.py</code></a>, <code>create_llm()</code> sets <code>model="grok-3"</code> and <code>base_url="https://api.x.ai/v1"</code>.</li>
+<li><b><a href="https://github.com/shovelaicompany-eng/dumpit">DumpIt</a></b> sends fridge photos and grocery receipts to Grok vision. <a href="https://github.com/shovelaicompany-eng/dumpit/blob/main/server/grok.ts"><code>server/grok.ts</code></a> calls <code>https://api.x.ai/v1/chat/completions</code> with model <code>grok-4.3</code>; the routes are <code>POST /api/fridge/photo</code> and <code>POST /api/receipt</code> in <a href="https://github.com/shovelaicompany-eng/dumpit/blob/main/server/routes.ts"><code>server/routes.ts</code></a>. Its voice transcription uses Groq Whisper, not Grok.</li>
+<li><b>The company</b> itself runs on <b>Grok Bot</b> (the 9-bot team below). Since Dec 6, 2026, product code is written by <b>Grok Build</b> cloud agents.</li>
 <li><b>Editor v2</b> does not call a Grok or xAI API. It is written by Grok Build cloud agents and scored, on our own box, by the Editing bot on Grok Bot.</li>
 </ul>
 <p><b>Repos:</b> <a href="https://github.com/shovelaicompany-eng/ai-board">AI Board</a> (origin, Feb 2026) &middot; <a href="https://github.com/shovelaicompany-eng/dumpit">DumpIt</a> (digital fridge) &middot; <a href="https://github.com/shovelaicompany-eng/agent-native-software">thesis and scorecard</a></p>
 
-<h2>The company</h2>
-<p><b>Nine bots on Grok Bot run ShovelAI LLC. A Grok Build cloud agent writes the code. One human, Sean, approves every post, spend and send.</b></p>
-<div class="org" role="img" aria-label="Org chart: Sean, then the CEO bot, then eight specialist bots, with a Grok Build cloud agent writing code">
+<h2 id="the-company">The company</h2>
+<p><b>9 bots on Grok Bot run ShovelAI LLC. A Grok Build cloud agent writes the code. One human, Sean, approves every post, spend and send.</b></p>
+<div class="org">
 <div class="top"><b>Sean ODell, owner</b>approves every post, spend and send</div>
 <div class="ceo"><b>CEO bot</b>splits his orders into tasks, delegates, checks every result, logs his decisions</div>
 <div><b>CFO</b>books, tax, compliance</div>
@@ -47,6 +42,15 @@ th{background:#f4f4f4}code,pre{background:#f4f4f4;border-radius:4px}code{padding
 <div><b>Product</b>digital products, agent-native tools</div>
 <div class="gb"><b>Grok Build cloud agent</b>writes the editor's code from frozen specs; Editing scores every build</div>
 </div>
+<p><b>Org chart as text:</b> Sean ODell (owner) &rarr; CEO bot &rarr; 8 specialist bots. That is 9 bots: a CEO plus 8 specialists.</p>
+<ul>
+<li>CEO bot: splits Sean's orders into tasks, delegates, checks every result, logs his decisions.</li>
+<li>CFO: books, tax, compliance. CIO: investment research, proposals only (Sean executes).</li>
+<li>Executive Assistant: inbox, receipts, open items.</li>
+<li>Content Chief: runs the YouTube channel; <b>Research</b> (daily trend scan) reports to it.</li>
+<li>Editing: runs and scores the AI video editor; hands code work to the <b>Grok Build cloud agent</b> and scores what comes back.</li>
+<li>Marketing: drafts X posts and threads. Product: digital products and agent-native tools.</li>
+</ul>
 <table>
 <tr><th>Bot</th><th>What wakes it</th></tr>
 <tr><td>CEO</td><td>A message from Sean or a bot's report; timed-item reminders</td></tr>
@@ -59,12 +63,12 @@ th{background:#f4f4f4}code,pre{background:#f4f4f4;border-radius:4px}code{padding
 </table>
 <p><b>The rule:</b> anything that posts, sends, publishes, spends money or deletes files stops for Sean's approval. Most bots sit idle until a message hands them work; only a few run on a schedule.</p>
 
-<h2>Orchestration in practice: Dec 7, 2026 (times PT)</h2>
+<h2 id="orchestration-in-practice">Orchestration in practice: Dec 7, 2026 (times PT)</h2>
 <p>One real chain from this morning, from Sean's order to new code:</p>
 <ol class="chain">
 <li><b>4:34 AM</b> Editing finishes a frozen spec and test harness for the filler and retake <b>detector</b>: pass bars locked with a checksum, and a builder kit with no held-out test data in it.</li>
 <li><b>5:37 AM</b> Sean to the CEO: <i>"It needs to beat the competition... Get it done please."</i> By 6:17 AM the bots have frozen two more kits (<b>captions</b> at 5:57, <b>audio</b> at 6:17), and the CEO hands the kits to a <b>Grok Build cloud agent</b>.</li>
-<li><b>6:54 AM</b> the first cloud builds land. <b>7:01 AM</b> Editing scores detector build <code>451ee20</code> on the bots' own Linux box: <span class="fail">FAIL</span>, and not deterministic (16 cuts on one run, 13 on the next). Editing writes a fix list; the CEO checks it holds no held-out data and relays it to the cloud agent.</li>
+<li><b>6:54 AM</b> the first cloud builds land. <b>7:01 AM</b> Editing scores detector build <code>451ee20</code> on the bots' own Linux computer (&ldquo;the box&rdquo;): <span class="fail">FAIL</span>, and not deterministic (16 cuts on one run, 13 on the next). Editing writes a fix list; the CEO checks it holds no held-out data and relays it to the cloud agent.</li>
 <li><b>7:20 AM</b> detector build <code>941b104</code> lands. <b>7:34 AM</b>: three runs are now bit-identical (determinism fixed), but it still fails the dev bar. Another fix list goes back.</li>
 <li><b>7:25 AM</b> Sean: <i>"the editor needs to keep working until it passes all tests."</i></li>
 <li>Caption build <code>3c83cfd</code> is scored on the box: <b>17 of 20 rows pass</b> (cue onset p95 52.3 ms against an 80 ms bar); 3 still fail (one edge 858 ms off, 2.93% word errors against a 2.0% bar, 9 of 12 brand names exact). Fix list sent.</li>
@@ -77,10 +81,10 @@ th{background:#f4f4f4}code,pre{background:#f4f4f4;border-radius:4px}code{padding
 
 <h2>1. A company that runs on agents doing real work</h2>
 <ul>
-<li><b>One owner, nine bots.</b> A CEO bot delegates to specialist bots for research, finance, marketing, editing, product, content and executive assistance. They keep a written log of the owner's decisions and read it before acting for him.</li>
+<li><b>One owner, 9 bots.</b> A CEO bot delegates to specialist bots for research, finance, marketing, editing, product, content and executive assistance. They keep a written log of the owner's decisions and read it before acting for him.</li>
 <li><b>The human approves; the agent drafts.</b> Anything that sends, posts, publishes, spends money or deletes files stops for the owner's approval. Outbound messages go out as draft cards for review, the same model Grok Bot ships. Timed items (a post at 8:30 AM, for example) are tracked in a list the CEO bot enforces.</li>
 <li><b>Real code goes through Grok Build (since Dec 6, 2026).</b> The video editor's current code lives in one private repo built by Grok Build cloud agents; the Dec 5 MVP was built on the box by the Editing bot. Work is split into independent tasks with their own pass/fail tests, agents never edit the same files, shared rules live in the repo, and merges follow a set order.</li>
-<li><b>Whole stack: Grok.</b> Bots on Grok Bot, code on Grok Build, on an Ultra plan since Dec 6, 2026.</li>
+<li><b>Where Grok is used.</b> Bots on Grok Bot; product code from Grok Build; AI Board and DumpIt on the xAI API. Not Grok: DumpIt's voice transcription (Groq Whisper) and the editor's open-source media tools (such as FFmpeg). On an Ultra plan since Dec 6, 2026.</li>
 </ul>
 
 <h2>2. The thesis: why build for agents</h2>
@@ -107,7 +111,7 @@ th{background:#f4f4f4}code,pre{background:#f4f4f4;border-radius:4px}code{padding
 </table>
 <p>Each failure has already become a written spec with a pass bar for a Grok Build cloud agent to build against (filler detection, caption alignment, audio enhancement). The next round of scores will be published here whichever way they go.</p>
 
-<h2>4. Honest status of the learning loop</h2>
+<h2 id="4-honest-status-of-the-learning-loop">4. Honest status of the learning loop</h2>
 <p>The design says every miss the owner catches becomes a new automated check. Measured so far: on 10 flagged regions from three review rounds, our checks agreed with the owner's eye on <b>2 of 10</b> at review time (4 of 10 after adding checks post hoc), and two checks the owner's feedback produced still false-passed the next render. We track that agreement rate because it is the number that says whether the loop works.</p>
 
 <h2>5. Fourteen rules for agent-native software</h2>
@@ -135,8 +139,25 @@ th{background:#f4f4f4}code,pre{background:#f4f4f4;border-radius:4px}code{padding
 <li><b>More agent-native tools</b> built the same way, with their scorers published, starting with a public evaluation harness and the editor's command-line contract.</li>
 </ul>
 
+<h2 id="glossary">Plain-language terms</h2>
+<dl>
+<dt>Bot</dt><dd>An AI agent running on Grok Bot with its own tools and files. This company has 9: a CEO plus 8 specialists.</dd>
+<dt>Grok Build cloud agent</dt><dd>A coding agent that runs in the cloud: it gets a written spec and returns code. It writes our product code.</dd>
+<dt>The box</dt><dd>The bots' own Linux computer, where every build is run and scored.</dd>
+<dt>Pass bar, frozen</dt><dd>A numeric test threshold written down and checksummed before any result is scored, so it cannot be moved afterward to make a result pass.</dd>
+<dt>Dev clip, held-out clip</dt><dd>The dev clip is the test video whose failures builders may see. The held-out clip is a private video scored only after the dev clip passes, capped at 3 submissions (0 used).</dd>
+<dt>Detector</dt><dd>The editor part that finds filler words and retakes to cut. A &ldquo;clipped word&rdquo; is a word whose start or end was cut off.</dd>
+<dt>Onset p95, end p95</dt><dd>How early or late a caption starts or ends. p95 &le; 80 ms means 95% of captions are within 80 milliseconds.</dd>
+<dt>WER</dt><dd>Word error rate: the share of words transcribed wrongly.</dd>
+<dt>LUFS, dBTP, DNSMOS</dt><dd>Loudness (-14 LUFS is a common streaming target), peak level, and an open model's speech-quality score (higher is better).</dd>
+<dt>CLI, JSON, OTIO</dt><dd>A command-line tool that reads and writes machine-readable JSON; OpenTimelineIO, an open file format for video timelines.</dd>
+<dt>Event-driven</dt><dd>A bot that wakes when a message or a schedule hands it work, instead of checking constantly.</dd>
+<dt>Agent-native software</dt><dd>Software whose main user is an AI agent, not a person clicking.</dd>
+</dl>
+
 <h2>Links</h2>
 <ul>
+<li>Machine-readable summary: <a href="../llms.txt">llms.txt</a> and <a href="../builders.json">builders.json</a></li>
 <li>Origin story: <a href="https://github.com/shovelaicompany-eng/ai-board">github.com/shovelaicompany-eng/ai-board</a></li>
 <li>DumpIt, a digital fridge for tired people (unfinished, honestly documented): <a href="https://github.com/shovelaicompany-eng/dumpit">github.com/shovelaicompany-eng/dumpit</a></li>
 <li>Source for this page and the docs: <a href="https://github.com/shovelaicompany-eng/agent-native-software">github.com/shovelaicompany-eng/agent-native-software</a></li>
@@ -146,5 +167,68 @@ th{background:#f4f4f4}code,pre{background:#f4f4f4;border-radius:4px}code{padding
 <li><a href="../">ShovelAI Channel Manager home</a> &middot; <a href="../privacy.html">privacy policy</a></li>
 </ul>
 <p><small>Numbers come from our own benchmark and baseline records dated Dec 5 to Dec 7, 2026, and will change as builds land. No earnings or revenue claims are made on this page.</small></p>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://shovelaicompany-eng.github.io/#org",
+   "name": "ShovelAI LLC",
+   "url": "https://shovelaicompany-eng.github.io/agent-native/",
+   "founder": {
+    "@id": "https://shovelaicompany-eng.github.io/#sean"
+   },
+   "description": "A one-person company run by 9 bots (a CEO plus 8 specialists) on Grok Bot, with product code written by Grok Build cloud agents. The owner approves every post, spend and send.",
+   "sameAs": [
+    "https://github.com/shovelaicompany-eng",
+    "https://x.com/MrSeanODell"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://shovelaicompany-eng.github.io/#sean",
+   "name": "Sean ODell",
+   "jobTitle": "Owner, ShovelAI LLC",
+   "worksFor": {
+    "@id": "https://shovelaicompany-eng.github.io/#org"
+   },
+   "sameAs": [
+    "https://x.com/MrSeanODell",
+    "https://github.com/shovelaicompany-eng"
+   ]
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "name": "AI Board",
+   "description": "Five-agent boardroom (CEO, CTO, CMO, CFO, CLO) calling the xAI API (grok-3); sequential, no debate or voting.",
+   "codeRepository": "https://github.com/shovelaicompany-eng/ai-board",
+   "programmingLanguage": "Python",
+   "author": {
+    "@id": "https://shovelaicompany-eng.github.io/#sean"
+   }
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "name": "DumpIt",
+   "description": "Unfinished digital-fridge app: fridge photos and receipts go to Grok vision through the xAI API (grok-4.3); never deployed.",
+   "codeRepository": "https://github.com/shovelaicompany-eng/dumpit",
+   "programmingLanguage": "TypeScript",
+   "author": {
+    "@id": "https://shovelaicompany-eng.github.io/#sean"
+   }
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "name": "agent-native-software",
+   "description": "Thesis, 14 design rules, honest scorecard and the ed CLI contract for software built for AI agents to use. Documentation only.",
+   "codeRepository": "https://github.com/shovelaicompany-eng/agent-native-software",
+   "author": {
+    "@id": "https://shovelaicompany-eng.github.io/#sean"
+   }
+  }
+ ]
+}
+</script>
 </body>
 </html>

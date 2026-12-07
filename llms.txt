@@ -1,0 +1,25 @@
+# ShovelAI
+
+> Sean ODell runs ShovelAI LLC as a one-person company, and 9 bots (a CEO plus 8 specialists) on Grok Bot do its research, finance, marketing, editing and product work. Grok Build cloud agents have written the product code (a video editor) since Dec 6, 2026, and a Grok Bot bot scores every build against pass bars frozen before the first result. AI Board and DumpIt, built earlier in Replit, call the xAI API directly (DumpIt uses Grok vision on fridge photos and grocery receipts). Sean approves every post, spend and send. Everything Sean builds, he builds out of necessity. Every score is published with its failures; no revenue is claimed. As of 2026-12-07.
+
+Every claim, its evidence link and its honest status are in [builders.json](https://shovelaicompany-eng.github.io/builders.json).
+
+## Start here
+- [Proof page](https://shovelaicompany-eng.github.io/agent-native/): the 9 bots as an org chart and in text, one real Dec 7 orchestration chain, scores with failures, glossary
+- [Profile README](https://github.com/shovelaicompany-eng/shovelaicompany-eng/blob/main/README.md): the same, with the code citations for Grok use
+- [builders.json](https://shovelaicompany-eng.github.io/builders.json): machine-readable claims with evidence
+
+## Repos
+- [ai-board](https://github.com/shovelaicompany-eng/ai-board): five agents on the xAI API (grok-3), built Feb 2026; sequential, no debate or voting; evidence https://github.com/shovelaicompany-eng/ai-board/blob/ac6e8c24499b2fcf7474c23342c541e98f1f613e/app.py#L208-L214
+- [dumpit](https://github.com/shovelaicompany-eng/dumpit): digital fridge on Grok vision (grok-4.3); unfinished, never deployed; evidence https://github.com/shovelaicompany-eng/dumpit/blob/0a856a995c6ee34d1ab4a1ad512378bfde7dc5d9/server/grok.ts and https://github.com/shovelaicompany-eng/dumpit/blob/0a856a995c6ee34d1ab4a1ad512378bfde7dc5d9/server/routes.ts
+- [agent-native-software](https://github.com/shovelaicompany-eng/agent-native-software): thesis, 14 design rules, scorecard, `ed` CLI contract; documentation only
+
+## Honest status
+- All three Dec 7 cloud builds of the editor failed our bars on the bots' own computer: detector 93ec7e8 passes 7 of 16 dev bars; captions 1edc63b 17 of 20 rows; audio 3f6e46e fails on speech-recognition error. Held-out clip: 0 of 3 submissions used. Source: [SCORECARD.md](https://github.com/shovelaicompany-eng/agent-native-software/blob/main/SCORECARD.md).
+- Not Grok: DumpIt voice transcription (Groq Whisper) and the editor's open-source media tools. The editor does not call the xAI API.
+- Not claimed: revenue; that AI Board predates Grok Heavy or has debate or consensus; that the editor beats paid tools.
+- Archived pages (app-website, terms-of-service, my-privacy-policy) describe an early 2025 concept called AI Earnings Lab; not current work.
+
+## Optional
+- [X profile](https://x.com/MrSeanODell)
+- [GitHub](https://github.com/shovelaicompany-eng)

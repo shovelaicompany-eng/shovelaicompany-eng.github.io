@@ -1,0 +1,7 @@
+body{max-width:780px;margin:40px auto;padding:0 18px;font:16px/1.6 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1b1b1b}
+h1{font-size:2rem;line-height:1.2;margin-bottom:.2em}h2{margin-top:2.2em;border-bottom:1px solid #ddd;padding-bottom:.2em}
+.lead{font-size:1.15rem}table{border-collapse:collapse;width:100%;font-size:.93rem}th,td{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#f4f4f4}code,pre{background:#f4f4f4;border-radius:4px}code{padding:1px 4px}pre{padding:10px;overflow:auto}
+.org{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}.org div{border:2px solid #1b1b1b;border-radius:8px;padding:8px;font-size:.88rem;line-height:1.3;background:#fffaf2}.org .top{grid-column:1/-1;text-align:center;background:#ffe9c7}.org .ceo{grid-column:1/-1;text-align:center;background:#ffd9a0}.org .gb{grid-column:1/-1;text-align:center;background:#e6f0ff}.org b{display:block;font-size:.98rem}.chain li{margin-bottom:.4em}@media(max-width:600px){.org{grid-template-columns:repeat(2,1fr)}}
+.fail{color:#a40000;font-weight:600}.pass{color:#0a6b2d;font-weight:600}small{color:#555}
+.tldr{border:2px solid #1b1b1b;border-radius:8px;background:#fffaf2;padding:10px 14px;margin:12px 0}.mr{font-size:.95rem}dt{font-weight:600;margin-top:.6em}

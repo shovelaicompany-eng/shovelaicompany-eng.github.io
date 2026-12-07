@@ -1,0 +1,204 @@
+{
+  "schema": "builders.json v1",
+  "as_of": "2026-12-07",
+  "purpose": "Machine-readable summary of Sean ODell's Grok for Builders application. Every claim has an evidence link and an honest status. Nothing here is a revenue claim.",
+  "who": {
+    "name": "Sean ODell",
+    "company": "ShovelAI LLC",
+    "structure": "one-person company (single-member LLC)",
+    "x": "https://x.com/MrSeanODell",
+    "github": "https://github.com/shovelaicompany-eng"
+  },
+  "what": "9 bots (a CEO plus 8 specialists) on Grok Bot run ShovelAI LLC's research, finance, marketing, editing and product work; Grok Build cloud agents write the product code (an AI video editor) and a Grok Bot bot scores every build; AI Board and DumpIt call the xAI API. The owner approves every post, spend and send.",
+  "stack": {
+    "grok_bot": "9 bots: CEO, CFO, CIO, Executive Assistant, Content Chief, Research, Editing, Marketing, Product",
+    "grok_build": "cloud agents write the editor's code from frozen specs since Dec 6, 2026; the repo is private",
+    "xai_api": {
+      "ai_board": "model grok-3",
+      "dumpit": "model grok-4.3, text and Grok vision"
+    },
+    "not_grok": [
+      "DumpIt voice transcription uses Groq Whisper",
+      "the editor's media and speech tools are open source (FFmpeg, OpenTimelineIO, Parakeet and others); the editor does not call the xAI API",
+      "AI Board and DumpIt were generated with Replit's AI agent before Grok Build cloud agents took over product code"
+    ]
+  },
+  "bots": [
+    {
+      "name": "CEO",
+      "job": "splits the owner's orders into tasks, delegates, checks every result, logs the owner's decisions",
+      "wakes_on": "a message from the owner or a bot's report; timed-item reminders"
+    },
+    {
+      "name": "CFO",
+      "job": "bookkeeping, ledger, tax estimates, compliance tracker",
+      "wakes_on": "a CEO assignment; a weekly scorecard"
+    },
+    {
+      "name": "CIO",
+      "job": "investment research and monitoring; proposals only, the owner executes",
+      "wakes_on": "a weekly trigger check"
+    },
+    {
+      "name": "Executive Assistant",
+      "job": "inbox intake, receipts, reminders, open items",
+      "wakes_on": "a CEO assignment"
+    },
+    {
+      "name": "Content Chief",
+      "job": "YouTube channel operations",
+      "wakes_on": "a CEO assignment; Research reports"
+    },
+    {
+      "name": "Research",
+      "job": "daily YouTube, X and TikTok trend scan; reports to Content Chief",
+      "wakes_on": "a daily schedule"
+    },
+    {
+      "name": "Editing",
+      "job": "runs and scores the AI video editor, writes fix lists for Grok Build",
+      "wakes_on": "new footage; a new cloud build handed over by the CEO"
+    },
+    {
+      "name": "Marketing",
+      "job": "drafts X posts, threads and images; the owner posts",
+      "wakes_on": "a CEO brief"
+    },
+    {
+      "name": "Product",
+      "job": "digital products and agent-native tool research",
+      "wakes_on": "a CEO brief"
+    }
+  ],
+  "repos": [
+    {
+      "name": "shovelaicompany-eng",
+      "url": "https://github.com/shovelaicompany-eng/shovelaicompany-eng",
+      "role": "profile README: company, org chart, one real orchestration chain"
+    },
+    {
+      "name": "ai-board",
+      "url": "https://github.com/shovelaicompany-eng/ai-board",
+      "role": "origin story: five-agent boardroom on the xAI API, built Feb 2026",
+      "status": "working code, unmaintained, no hosted demo"
+    },
+    {
+      "name": "dumpit",
+      "url": "https://github.com/shovelaicompany-eng/dumpit",
+      "role": "digital fridge app on Grok vision",
+      "status": "unfinished, never deployed, fridge accuracy known weak"
+    },
+    {
+      "name": "agent-native-software",
+      "url": "https://github.com/shovelaicompany-eng/agent-native-software",
+      "role": "thesis, 14 design rules, honest scorecard, ed CLI contract",
+      "status": "documentation only; product code is private"
+    },
+    {
+      "name": "shovelaicompany-eng.github.io",
+      "url": "https://shovelaicompany-eng.github.io/",
+      "role": "proof page, llms.txt, builders.json"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "ShovelAI LLC is run by 9 bots (a CEO plus 8 specialists) on Grok Bot.",
+      "evidence": "https://github.com/shovelaicompany-eng/shovelaicompany-eng/blob/main/README.md#the-company",
+      "status": "self-reported; the bots' operating logs are private and not published"
+    },
+    {
+      "id": "C2",
+      "claim": "The owner approves every post, spend and send; bots draft.",
+      "evidence": "https://github.com/shovelaicompany-eng/agent-native-software/blob/main/DESIGN_RULES.md#L17",
+      "status": "stated rule (design rule 13); enforcement is by the CEO bot and the owner, not independently auditable from public files"
+    },
+    {
+      "id": "C3",
+      "claim": "Grok Build cloud agents have written the editor's product code since Dec 6, 2026; the Dec 5 MVP was built earlier on the box by the Editing bot.",
+      "evidence": "https://github.com/shovelaicompany-eng/agent-native-software/blob/main/ED_CLI.md#L20",
+      "status": "code repo is private; build commit ids and box scores are public in SCORECARD.md"
+    },
+    {
+      "id": "C4",
+      "claim": "AI Board runs Grok agents through the xAI API (model grok-3).",
+      "evidence": "https://github.com/shovelaicompany-eng/ai-board/blob/ac6e8c24499b2fcf7474c23342c541e98f1f613e/app.py#L208-L214",
+      "status": "verified in code"
+    },
+    {
+      "id": "C5",
+      "claim": "DumpIt sends fridge photos and receipts to Grok vision (model grok-4.3) through POST /api/fridge/photo and POST /api/receipt.",
+      "evidence": [
+        "https://github.com/shovelaicompany-eng/dumpit/blob/0a856a995c6ee34d1ab4a1ad512378bfde7dc5d9/server/grok.ts#L1-L2",
+        "https://github.com/shovelaicompany-eng/dumpit/blob/0a856a995c6ee34d1ab4a1ad512378bfde7dc5d9/server/grok.ts#L194-L260",
+        "https://github.com/shovelaicompany-eng/dumpit/blob/0a856a995c6ee34d1ab4a1ad512378bfde7dc5d9/server/grok.ts#L368-L410",
+        "https://github.com/shovelaicompany-eng/dumpit/blob/0a856a995c6ee34d1ab4a1ad512378bfde7dc5d9/server/routes.ts#L232",
+        "https://github.com/shovelaicompany-eng/dumpit/blob/0a856a995c6ee34d1ab4a1ad512378bfde7dc5d9/server/routes.ts#L389"
+      ],
+      "status": "verified in code; never deployed, and the README says fridge accuracy is the known weak point"
+    },
+    {
+      "id": "C6",
+      "claim": "AI Board was built about six months before Grok Bot's beta (Aug 11, 2026).",
+      "evidence": "https://github.com/shovelaicompany-eng/ai-board/blob/main/README.md#dates-what-is-verifiable-and-what-is-not",
+      "status": "dated from files in the original Replit project; NOT claimed to predate Grok Heavy (Jul 2025); it has no debate, voting or consensus loop and no tools"
+    },
+    {
+      "id": "C7",
+      "claim": "Every Dec 7 cloud build of the editor FAILED our frozen bars on the box: detector 93ec7e8 passes 7 of 16 dev bars (10 clipped words, bar 0); captions 1edc63b passes 17 of 20 rows (WER 2.93% vs a 2.0% bar); audio 3f6e46e fails on a +2.78 pp WER change vs a +0.5 pp bar.",
+      "evidence": [
+        "https://github.com/shovelaicompany-eng/agent-native-software/commit/449173aad50a4d9f754e60dc6e35ba972492363d",
+        "https://github.com/shovelaicompany-eng/agent-native-software/blob/main/SCORECARD.md"
+      ],
+      "status": "published with the failures; dev clips only; held-out 0 of 3 submissions used; cloud-claimed numbers (7.92 cuts/min, 2.35% WER, 176.9 ms) did not reproduce"
+    },
+    {
+      "id": "C8",
+      "claim": "One real chain on Dec 7: owner order, CEO, Editing, Grok Build cloud agent, new builds, box scores, fix lists back.",
+      "evidence": "https://shovelaicompany-eng.github.io/agent-native/#orchestration-in-practice",
+      "status": "timestamps come from the bots' file times and logs (private); the outcomes are the public scores in C7"
+    },
+    {
+      "id": "C9",
+      "claim": "Bots wake on a message or a schedule instead of polling constantly.",
+      "evidence": "https://github.com/shovelaicompany-eng/shovelaicompany-eng/blob/main/README.md#the-company",
+      "status": "self-reported design; token savings are NOT measured and no saving is claimed"
+    },
+    {
+      "id": "C10",
+      "claim": "The loop score, find the failing check, hand a spec to a coding agent, re-score is partly automated.",
+      "evidence": "https://shovelaicompany-eng.github.io/agent-native/#4-honest-status-of-the-learning-loop",
+      "status": "partial: the CEO bot relays fix lists by hand; on 10 flagged regions the checks agreed with the owner on 2 of 10 at review time"
+    },
+    {
+      "id": "C11",
+      "claim": "Everything Sean builds, he builds out of necessity.",
+      "evidence": [
+        "https://github.com/shovelaicompany-eng/ai-board/blob/main/README.md",
+        "https://github.com/shovelaicompany-eng/dumpit/blob/0a856a995c6ee34d1ab4a1ad512378bfde7dc5d9/README.md"
+      ],
+      "status": "the owner's statement, with each project's stated need documented in its README"
+    },
+    {
+      "id": "C12",
+      "claim": "No revenue or earnings are claimed.",
+      "evidence": "https://shovelaicompany-eng.github.io/agent-native/",
+      "status": "stated on the proof page; Payhip product listings exist but sales are not verified here or claimed"
+    }
+  ],
+  "not_claimed": [
+    "revenue or earnings",
+    "that AI Board predates Grok Heavy",
+    "that AI Board has debate or consensus",
+    "that the editor beats paid tools (it does not yet)",
+    "that the editor calls the xAI API",
+    "that DumpIt is deployed or accurate"
+  ],
+  "archived_pages": "app-website, terms-of-service and my-privacy-policy are archived 2025 pages for an early app concept named AI Earnings Lab. It is not current work and makes no earnings claims.",
+  "ask": "Early access to Grok Bot and Grok Build features, plus a way for a Grok Bot bot to hand heavy jobs to Grok Build without hand-driving.",
+  "links": {
+    "proof_page": "https://shovelaicompany-eng.github.io/agent-native/",
+    "llms_txt": "https://shovelaicompany-eng.github.io/llms.txt",
+    "x": "https://x.com/MrSeanODell"
+  }
+}
