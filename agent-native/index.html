@@ -19,6 +19,9 @@ th{background:#f4f4f4}code,pre{background:#f4f4f4;border-radius:4px}code{padding
 <p class="lead">ShovelAI is testing two things at once: whether <b>one person can run a real company through AI agents</b>, and what software should look like when its main user is an agent, not a person. Most software is built for people to click. We build tools that agents drive directly through a command line and JSON, with no GUI in the core, that score their own output against pass bars <b>frozen before the first result</b>, and that stop for a human only to approve spending, posting or sending.</p>
 <p>The whole company runs on <b>Grok Bot</b> (a CEO bot and eight specialist bots covering research, finance, marketing, editing, product and content), and every line of real product code is written by <b>Grok Build</b> cloud agents in a private repository. Sean ODell is the owner and final decision-maker. We publish our failures with the numbers, because a verifier that cannot say "no" is not a verifier.</p>
 
+<h2>Where it started: built out of necessity</h2>
+<p><b>Everything we build, we build out of necessity.</b> In February 2026 Sean had an LLC with nothing to sell yet and no staff, so he built <a href="https://github.com/shovelaicompany-eng/ai-board">AI Board</a>: five Grok-powered agents (CEO, CTO, CMO, CFO, CLO), each with its own identity and specialty, reporting to an AI CEO, with persistent memory between sessions. Its earliest dated files are Feb 9 to 11, 2026, about six months before Grok Bot's beta (Aug 11, 2026). It was a simple sequential design (specialists first, CEO synthesis last, no tools), and it showed what was missing: real tools, a computer of its own, machine-checkable output and a human approval step. Grok Bot supplied the first; the rest we build ourselves. Each later project follows the same rule: the editor exists because a fragrance YouTube channel's bottleneck is editing; the bookkeeping workbook because fee-netting got messy in Sean's own books.</p>
+
 <h2>1. A company that runs on agents doing real work</h2>
 <ul>
 <li><b>One owner, nine bots.</b> A CEO bot delegates to specialist bots for research, finance, marketing, editing, product, content and executive assistance. They keep a written log of the owner's decisions and read it before acting for him.</li>
@@ -81,6 +84,7 @@ th{background:#f4f4f4}code,pre{background:#f4f4f4;border-radius:4px}code{padding
 
 <h2>Links</h2>
 <ul>
+<li>Origin story: <a href="https://github.com/shovelaicompany-eng/ai-board">github.com/shovelaicompany-eng/ai-board</a></li>
 <li>Source for this page and the docs: <a href="https://github.com/shovelaicompany-eng/agent-native-software">github.com/shovelaicompany-eng/agent-native-software</a></li>
 <li>GitHub: <a href="https://github.com/shovelaicompany-eng">github.com/shovelaicompany-eng</a></li>
 <li>X: <a href="https://x.com/MrSeanODell">@MrSeanODell</a></li>
