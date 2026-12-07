@@ -21,6 +21,17 @@ th{background:#f4f4f4}code,pre{background:#f4f4f4;border-radius:4px}code{padding
 <p>The whole company runs on <b>Grok Bot</b> (a CEO bot and eight specialist bots, shown below), and since Dec 6, 2026 all product code is written by <b>Grok Build</b> cloud agents in a private repository. The Dec 5 editor MVP that proved the CLI idea (184 s to 143 s, 24 operations) was built on the box by the Editing bot, before that rule. Sean ODell is the owner and final decision-maker. We publish our failures with the numbers, because a verifier that cannot say "no" is not a verifier.</p>
 
 
+
+<h2>Grok in everything I build</h2>
+<p>Sean uses Grok in every product, not as a wrapper around it but in the product itself:</p>
+<ul>
+<li><b><a href="https://github.com/shovelaicompany-eng/ai-board">AI Board</a></b> runs five agents on the xAI Grok API. In <a href="https://github.com/shovelaicompany-eng/ai-board/blob/main/app.py"><code>app.py</code></a>, <code>create_llm()</code> sets <code>model="grok-3"</code> and <code>base_url="https://api.x.ai/v1"</code>.</li>
+<li><b><a href="https://github.com/shovelaicompany-eng/dumpit">DumpIt</a></b> sends fridge photos and grocery receipts to Grok vision. <a href="https://github.com/shovelaicompany-eng/dumpit/blob/main/server/grok.ts"><code>server/grok.ts</code></a> calls <code>https://api.x.ai/v1/chat/completions</code> with model <code>grok-4.3</code>; the routes are <code>POST /api/fridge/photo</code> and <code>POST /api/receipt</code> in <a href="https://github.com/shovelaicompany-eng/dumpit/blob/main/server/routes.ts"><code>server/routes.ts</code></a>.</li>
+<li><b>The company</b> itself runs on <b>Grok Bot</b> (the nine-bot team below). Since Dec 6, 2026, product code is written by <b>Grok Build</b> cloud agents.</li>
+<li><b>Editor v2</b> does not call a Grok or xAI API. It is written by Grok Build cloud agents and scored, on our own box, by the Editing bot on Grok Bot.</li>
+</ul>
+<p><b>Repos:</b> <a href="https://github.com/shovelaicompany-eng/ai-board">AI Board</a> (origin, Feb 2026) &middot; <a href="https://github.com/shovelaicompany-eng/dumpit">DumpIt</a> (digital fridge) &middot; <a href="https://github.com/shovelaicompany-eng/agent-native-software">thesis and scorecard</a></p>
+
 <h2>The company</h2>
 <p><b>Nine bots on Grok Bot run ShovelAI LLC. A Grok Build cloud agent writes the code. One human, Sean, approves every post, spend and send.</b></p>
 <div class="org" role="img" aria-label="Org chart: Sean, then the CEO bot, then eight specialist bots, with a Grok Build cloud agent writing code">
@@ -30,7 +41,7 @@ th{background:#f4f4f4}code,pre{background:#f4f4f4;border-radius:4px}code{padding
 <div><b>CIO</b>investment research; proposals only</div>
 <div><b>Executive Assistant</b>inbox, receipts, open items</div>
 <div><b>Content Chief</b>YouTube channel ops</div>
-<div><b>Fragrance Research</b>daily trend scan (reports to Content Chief)</div>
+<div><b>Research</b>daily trend scan (reports to Content Chief)</div>
 <div><b>Editing</b>runs and scores the AI video editor</div>
 <div><b>Marketing</b>drafts X posts and threads</div>
 <div><b>Product</b>digital products, agent-native tools</div>
@@ -42,8 +53,8 @@ th{background:#f4f4f4}code,pre{background:#f4f4f4;border-radius:4px}code{padding
 <tr><td>CFO</td><td>A CEO assignment; a weekly scorecard</td></tr>
 <tr><td>CIO</td><td>A weekly trigger check</td></tr>
 <tr><td>Executive Assistant, Marketing, Product</td><td>A CEO assignment or brief</td></tr>
-<tr><td>Content Chief</td><td>A CEO assignment; Fragrance Research reports</td></tr>
-<tr><td>Fragrance Research</td><td>A daily schedule</td></tr>
+<tr><td>Content Chief</td><td>A CEO assignment; Research reports</td></tr>
+<tr><td>Research</td><td>A daily schedule</td></tr>
 <tr><td>Editing</td><td>New footage; a new cloud build handed over by the CEO</td></tr>
 </table>
 <p><b>The rule:</b> anything that posts, sends, publishes, spends money or deletes files stops for Sean's approval. Most bots sit idle until a message hands them work; only a few run on a schedule.</p>
