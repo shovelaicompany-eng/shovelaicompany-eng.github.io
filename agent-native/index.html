@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ShovelAI: software built for AI agents to use</title>
+<meta name="description" content="One person, a CEO bot and eight specialist bots on Grok Bot, with real code built by Grok Build cloud agents. We build agent-native software: tools AI agents drive directly, scored against pass bars frozen before the first result.">
+<style>
+body{max-width:780px;margin:40px auto;padding:0 18px;font:16px/1.6 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1b1b1b}
+h1{font-size:2rem;line-height:1.2;margin-bottom:.2em}h2{margin-top:2.2em;border-bottom:1px solid #ddd;padding-bottom:.2em}
+.lead{font-size:1.15rem}table{border-collapse:collapse;width:100%;font-size:.93rem}th,td{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#f4f4f4}code,pre{background:#f4f4f4;border-radius:4px}code{padding:1px 4px}pre{padding:10px;overflow:auto}
+.fail{color:#a40000;font-weight:600}.pass{color:#0a6b2d;font-weight:600}small{color:#555}
+</style>
+</head>
+<body>
+<p><small>ShovelAI LLC &middot; Redondo Beach, CA &middot; status as of Dec 7, 2026</small></p>
+<h1>Software built for AI agents to use</h1>
+<p class="lead">ShovelAI is testing two things at once: whether <b>one person can run a real company through AI agents</b>, and what software should look like when its main user is an agent, not a person. Most software is built for people to click. We build tools that agents drive directly through a command line and JSON, with no GUI in the core, that score their own output against pass bars <b>frozen before the first result</b>, and that stop for a human only to approve spending, posting or sending.</p>
+<p>The whole company runs on <b>Grok Bot</b> (a CEO bot and eight specialist bots covering research, finance, marketing, editing, product and content), and every line of real product code is written by <b>Grok Build</b> cloud agents in a private repository. Sean ODell is the owner and final decision-maker. We publish our failures with the numbers, because a verifier that cannot say "no" is not a verifier.</p>
+
+<h2>1. A company that runs on agents doing real work</h2>
+<ul>
+<li><b>One owner, nine bots.</b> A CEO bot delegates to specialist bots for research, finance, marketing, editing, product, content and executive assistance. They keep a written log of the owner's decisions and read it before acting for him.</li>
+<li><b>The human approves; the agent drafts.</b> Anything that sends, posts, publishes, spends money or deletes files stops for the owner's approval. Outbound messages go out as draft cards for review, the same model Grok Bot ships. Timed items (a post at 8:30 AM, for example) are tracked in a list the CEO bot enforces.</li>
+<li><b>Real code goes through Grok Build.</b> The video editor's code lives in one private repo built by a Grok Build cloud agent. Work is split into independent tasks with their own pass/fail tests, agents never edit the same files, shared rules live in the repo, and merges follow a set order.</li>
+<li><b>Whole stack: Grok.</b> Bots on Grok Bot, code on Grok Build, on an Ultra plan since Dec 6, 2026.</li>
+</ul>
+
+<h2>2. The thesis: why build for agents</h2>
+<p>Software made for agents has concrete strengths, each of which we use daily:</p>
+<table>
+<tr><th>Strength</th><th>What it looks like in our operation</th></tr>
+<tr><td><b>Agents operate it directly</b>, with no UI in the way</td><td>The editor's command line, <code>ed</code>, reads and writes JSON, never prompts, and returns machine-readable errors. Edits are typed operations on an OTIO timeline: each has a reason, an inverse for undo and frame-exact time.</td></tr>
+<tr><td><b>Deterministic and machine-checkable</b>, so pass bars can be frozen and scored automatically</td><td>Two fresh renders produced identical decoded-frame hashes. A killed render resumed and finished only the unfinished segments. Each benchmark's bars are frozen with a checksum before any candidate is scored, and the caption scorer ships with 2 positive and 10 negative control tests that prove it can fail.</td></tr>
+<tr><td><b>Faster and cheaper per task</b></td><td>CPU only, no GPU, free licences. One edited clip re-rendered 1 of 25 segments in 2.7 s. The keyer got 5.5x faster in one round (2.6 to 19.74 fps). <i>Not yet measured: agent token cost per run.</i></td></tr>
+<tr><td><b>It lets one person run a company</b></td><td>The owner only judges finished work and approves actions. Everything else (research, bookkeeping, drafting, scoring, building) is delegated.</td></tr>
+<tr><td><b>It fits Grok Bot and Grok Build exactly</b></td><td>Bot is the always-on teammate; Build is the coder that writes and fixes the tools. Each failed check becomes a spec handed to a Build cloud agent as a kit with a checksum and no media.</td></tr>
+</table>
+<p>Our own review adds a caution we state openly: no-GUI tools are no longer rare. The edge is the <b>verifier</b> (checks tied to outside references) plus the owner's accumulated judgment data in a narrow, repeated job, wrapped around the best free primitives. Interfaces alone are not the edge.</p>
+
+<h2>3. First product: an AI video editor, scored in public</h2>
+<p>Editor v2 is built for a locked-camera, green-screen fragrance review channel (The Collector's Chair). Its MVP scorecard on a 3-minute test clip: <span class="pass">15 PASS</span> / <span class="fail">2 FAIL</span> / 3 N/A (the two fails are caption timing). The MVP cut a 184.4 s clip to 142.7 s with 0 clipped words, 0 flash frames and no dead air over 0.8 s, and its test suite has 28 passing tests.</p>
+<p>We then benchmarked it against auto-editor, Recut, Descript and Gling under frozen pass bars. <b>Today we lose</b> on several layers, and we say so:</p>
+<table>
+<tr><th>Layer</th><th>Frozen bar</th><th>Today (honest)</th></tr>
+<tr><td>Caption timing</td><td>Cue onset p95 and end p95 each &le; 80 ms and below the best paid tool; word errors below the best paid tool; every brand name exact</td><td class="fail">Dev clip: onset p95 543 ms, 7 of 13 brand names correct, 19 of 49 cues span a jump cut. Held-out clip: onset p95 710 ms. (Recut also fails our bar: end p95 977 ms, 3.8% word errors.)</td></tr>
+<tr><td>Audio cleanup</td><td>-14 LUFS &plusmn; 0.5, true peak &le; -1.0 dBTP, quieter pauses, DNSMOS above raw, and better than the best paid enhancer</td><td class="fail">Our master makes speech quality worse (DNSMOS OVRL 2.62 down to 1.76 on one clip) and hits -0.0 dBTP. A free open noise-reduction model nearly clears the bar.</td></tr>
+<tr><td>Filler and retake removal</td><td>Remove the listed fillers without clipping words</td><td class="fail">v0 misses 17 of 17; Recut's GUI also missed 17 of 17. On cuts alone we make 0 false cuts and 1 clipped word against Recut's default of 11 false cuts and 110 clipped words.</td></tr>
+<tr><td>Render integrity</td><td>Deterministic, resumable, exact frame count</td><td class="pass">PASS (4,276 of 4,276 frames; hash-identical renders)</td></tr>
+</table>
+<p>Each failure has already become a written spec with a pass bar for a Grok Build cloud agent to build against (filler detection, caption alignment, audio enhancement). The next round of scores will be published here whichever way they go.</p>
+
+<h2>4. Honest status of the learning loop</h2>
+<p>The design says every miss the owner catches becomes a new automated check. Measured so far: on 10 flagged regions from three review rounds, our checks agreed with the owner's eye on <b>2 of 10</b> at review time (4 of 10 after adding checks post hoc), and two checks the owner's feedback produced still false-passed the next render. We track that agreement rate because it is the number that says whether the loop works.</p>
+
+<h2>5. Fourteen rules for agent-native software</h2>
+<ol>
+<li>Agents are the user (CLI, API or MCP; machine-readable input and output; no GUI in the core).</li>
+<li>A thin human layer only: people see results, approve and give feedback.</li>
+<li>Cheap hardware: ordinary CPUs, no GPU unless the payoff is proven.</li>
+<li>Runs unattended; measure the human hours saved, not raw speed.</li>
+<li>Checks itself against explicit checks before a person sees the output.</li>
+<li>Learns the owner's judgment: feedback is stored as labeled data and agreement is tracked.</li>
+<li>Gets better every round: every failure becomes a new check or rule.</li>
+<li>Quality bar: indistinguishable from expert work; never lower the bar to ship.</li>
+<li>One input, many outputs.</li>
+<li>Near-zero cost per use after the build.</li>
+<li>Data is the moat: results, feedback and pattern libraries are kept.</li>
+<li>Built properly: real code in a private repo built by Grok Build cloud agents, with versioned releases, checksums and a release gate.</li>
+<li>Safe by default: posting, sending, spending and deleting stop for a human; no secrets in output; platform rules respected.</li>
+<li>Beat the best at every layer, proved by a blind head-to-head benchmark on the same inputs. A layer that loses does not ship.</li>
+</ol>
+
+<h2>6. What we would use the program for</h2>
+<ul>
+<li><b>Early access and feedback with numbers.</b> We produce structured field reports by design: frozen specs, scored failures, usage logs.</li>
+<li><b>Bot and Build working together.</b> One concrete gap from our own use: letting a Grok Bot offload heavy jobs to Grok models without hand-driving Grok Build. We would test any connector for that on real work.</li>
+<li><b>More agent-native tools</b> built the same way, with their scorers published, starting with a public evaluation harness and the editor's command-line contract.</li>
+</ul>
+
+<h2>Links</h2>
+<ul>
+<li>Source for this page and the docs: <a href="https://github.com/shovelaicompany-eng/agent-native-software">github.com/shovelaicompany-eng/agent-native-software</a></li>
+<li>GitHub: <a href="https://github.com/shovelaicompany-eng">github.com/shovelaicompany-eng</a></li>
+<li>X: <a href="https://x.com/MrSeanODell">@MrSeanODell</a></li>
+<li>Contact: shovelaicompany@gmail.com</li>
+<li><a href="../">ShovelAI Channel Manager home</a> &middot; <a href="../privacy.html">privacy policy</a></li>
+</ul>
+<p><small>Numbers come from our own benchmark and baseline records dated Dec 5 to Dec 7, 2026, and will change as builds land. No earnings or revenue claims are made on this page.</small></p>
+</body>
+</html>
